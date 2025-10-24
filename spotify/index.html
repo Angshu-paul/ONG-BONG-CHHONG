@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VibeStream | Music for You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo"> <H3>ONG BONG CHHONG</H3> <h6>by angshu</h6> </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trending</a></li>
+        <li><a href="#">Playlists</a></li>
+        <li><a href="#">Artists</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Feel the Beat, Live the Music</h1>
+      <p>Stream your favorite tracks anywhere, anytime.</p>
+      <button class="btn">Start Listening</button>
+    </div>
+  </section>
+
+  <section class="songs">
+    <h2>Trending Now</h2>
+    <div class="song-grid">
+      <div class="song-card" data-song="song1.mp3">
+        <img src="https://i.imgur.com/O6r7G6U.jpg" alt="Song Cover">
+        <h3>Lost in Sound</h3>
+        <p>Shiloh Dynasty</p>
+      </div>
+      <div class="song-card" data-song="song2.mp3">
+        <img src="https://i.imgur.com/Fw8ZJ5b.jpg" alt="Song Cover">
+        <h3>Echoes</h3>
+        <p>Kurt Cobain</p>
+      </div>
+      <div class="song-card" data-song="song3.mp3">
+        <img src="https://i.imgur.com/FY9v2tP.jpg" alt="Song Cover">
+        <h3>Midnight Dreams</h3>
+        <p>Anupam Roy</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="music-player">
+      <div class="player-info">
+        <span id="song-title">No song playing</span>
+      </div>
+      <button id="play-btn">▶️</button>
+      <audio id="audio-player"></audio>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
